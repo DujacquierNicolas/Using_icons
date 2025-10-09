@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import {myIconAbTesting} from "svg-icon-starter";
 
 @Component({
   selector: 'app-root',
@@ -7,4 +8,5 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'Using_Icons';
+  protected readonly myIconAbTesting = myIconAbTesting;
 }
