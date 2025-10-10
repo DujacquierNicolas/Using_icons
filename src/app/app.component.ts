@@ -17,5 +17,5 @@ import {
 export class AppComponent {
   title = 'Using_Icons';
   protected readonly myIconAbTesting = myIconAbTesting;
-  protected readonly myIconPacMan = myIconPacMan;
+  protected readonly myIconAbjadArabic = myIconAbjadArabic;
 }

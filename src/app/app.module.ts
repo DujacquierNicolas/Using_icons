@@ -32,7 +32,7 @@ import {IconsModule} from "./modules/icons/icons.module";
     AppRoutingModule,
     MatIconModule,
     IconsModule.forRoot([
-      myIconAbTesting, myIconPacMan
+      myIconAbTesting, myIconPacMan, myIconAbjadArabic
       // myIconAbjadArabic, myIconApps, myIconAccount, myIconAccountArrowLeftOutline, myIconAccountBadgeHorizontal,
       // myIconAccountBoxMultipleOutline, myIconGamepad, myIconHospitalBoxOutline, myIconIceCream, myIconJellyfishOutline, myIconKarate, myIconLadybug,
       // myIconMagnet, myIconNail, myIconAt, myIconQi, myIconRabbit, myIconSafe
