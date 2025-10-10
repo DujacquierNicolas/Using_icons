@@ -1,10 +1,26 @@
 import { NgModule } from '@angular/core';
-import { BrowserModule } from '@angular/platform-browser';
-
+import { BrowserModule, DomSanitizer} from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
-import {MatIconModule, MatIconRegistry} from "@angular/material/icon";
-import {myIconAbTesting} from "svg-icon-starter"
+import { MatIconModule, MatIconRegistry } from "@angular/material/icon";
+import {
+  myIconAbjadArabic,
+  myIconAbTesting,
+  myIconAccount,
+  myIconAccountArrowLeftOutline,
+  myIconAccountBadgeHorizontal,
+  myIconAccountBoxMultipleOutline,
+  myIconApps,
+  myIconAt,
+  myIconGamepad,
+  myIconHospitalBoxOutline,
+  myIconIceCream,
+  myIconJellyfishOutline,
+  myIconKarate,
+  myIconLadybug,
+  myIconMagnet, myIconNail, myIconPacMan, myIconQi, myIconRabbit, myIconSafe
+} from "svg-icon-starter"
+import {IconsModule} from "./modules/icons/icons.module";
 
 
 @NgModule({
@@ -14,13 +30,16 @@ import {myIconAbTesting} from "svg-icon-starter"
   imports: [
     BrowserModule,
     AppRoutingModule,
-    MatIconModule
+    MatIconModule,
+    IconsModule.forRoot([
+      myIconAbTesting, myIconPacMan
+      // myIconAbjadArabic, myIconApps, myIconAccount, myIconAccountArrowLeftOutline, myIconAccountBadgeHorizontal,
+      // myIconAccountBoxMultipleOutline, myIconGamepad, myIconHospitalBoxOutline, myIconIceCream, myIconJellyfishOutline, myIconKarate, myIconLadybug,
+      // myIconMagnet, myIconNail, myIconAt, myIconQi, myIconRabbit, myIconSafe
+    ])
   ],
   providers: [],
   bootstrap: [AppComponent]
 })
 export class AppModule {
-  public constructor( iconRegistry: MatIconRegistry) {
-    iconRegistry.addSvgIconLiteral(myIconAbTesting.name, myIconAbTesting.data);
-  }
 }
