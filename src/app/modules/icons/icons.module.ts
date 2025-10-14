@@ -1,9 +1,9 @@
 import {Inject, InjectionToken, makeEnvironmentProviders, ModuleWithProviders, NgModule} from "@angular/core";
 import {MatIconModule, MatIconRegistry} from "@angular/material/icon";
-import {starkIcon} from "svg-icon-starter";
+import {starkIcon} from "svg-icon-starter/dist/";
 import {DomSanitizer} from "@angular/platform-browser";
 
-const ICONS_PROVIDER = new InjectionToken<starkIcon[]>("iconsProviders");
+export const ICONS_PROVIDER = new InjectionToken<starkIcon[]>("iconsProviders");
 
 @NgModule(
   {imports: [MatIconModule]}
@@ -19,7 +19,7 @@ export class IconsModule {
     // iconsToInject.forEach((icon) => iconRegistry.getNamedSvgIcon(icon.name).subscribe({error: () => {
     //   iconRegistry.addSvgIconLiteral(icon.name, domSanitizer.bypassSecurityTrustHtml(icon.data))
     // } }) );
-    iconsToInject.forEach((icon) => iconRegistry.addSvgIconLiteral(icon.name, domSanitizer.bypassSecurityTrustHtml(icon.data)));
+    iconsToInject.forEach((icon) => {console.log(icon); iconRegistry.addSvgIconLiteral(icon.name, domSanitizer.bypassSecurityTrustHtml(icon.data))} );
 
   }
 

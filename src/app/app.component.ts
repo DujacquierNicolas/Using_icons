@@ -7,7 +7,7 @@ import {
   myIconAt, myIconGamepad,
   myIconPacMan,
   myIconRabbit
-} from "svg-icon-starter";
+} from "svg-icon-starter/dist/";
 
 @Component({
   selector: 'app-root',
@@ -18,4 +18,7 @@ export class AppComponent {
   title = 'Using_Icons';
   protected readonly myIconAbTesting = myIconAbTesting;
   protected readonly myIconAbjadArabic = myIconAbjadArabic;
+  protected readonly myIconPacMan = myIconPacMan;
+
+
 }

@@ -6,20 +6,8 @@ import { MatIconModule, MatIconRegistry } from "@angular/material/icon";
 import {
   myIconAbjadArabic,
   myIconAbTesting,
-  myIconAccount,
-  myIconAccountArrowLeftOutline,
-  myIconAccountBadgeHorizontal,
-  myIconAccountBoxMultipleOutline,
-  myIconApps,
-  myIconAt,
-  myIconGamepad,
-  myIconHospitalBoxOutline,
-  myIconIceCream,
-  myIconJellyfishOutline,
-  myIconKarate,
-  myIconLadybug,
-  myIconMagnet, myIconNail, myIconPacMan, myIconQi, myIconRabbit, myIconSafe
-} from "svg-icon-starter"
+  myIconPacMan,
+} from "svg-icon-starter/dist/"
 import {IconsModule} from "./modules/icons/icons.module";
 
 
