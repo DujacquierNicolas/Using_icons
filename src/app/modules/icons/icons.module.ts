@@ -1,9 +1,10 @@
 import {Inject, InjectionToken, makeEnvironmentProviders, ModuleWithProviders, NgModule} from "@angular/core";
 import {MatIconModule, MatIconRegistry} from "@angular/material/icon";
-import {starkIcon} from "svg-icon-starter/dist/";
 import {DomSanitizer} from "@angular/platform-browser";
+import {mdiIcon} from "svg-icon-starter/dist";
 
-export const ICONS_PROVIDER = new InjectionToken<starkIcon[]>("iconsProviders");
+
+export const ICONS_PROVIDER = new InjectionToken<mdiIcon[]>("iconsProviders");
 
 @NgModule(
   {imports: [MatIconModule]}
@@ -13,7 +14,7 @@ export class IconsModule {
   public constructor(
     iconRegistry: MatIconRegistry,
     domSanitizer: DomSanitizer,
-    @Inject(ICONS_PROVIDER) iconsToInject: starkIcon[]
+    @Inject(ICONS_PROVIDER) iconsToInject: mdiIcon[]
   ) {
 
     // iconsToInject.forEach((icon) => iconRegistry.getNamedSvgIcon(icon.name).subscribe({error: () => {
@@ -23,17 +24,17 @@ export class IconsModule {
 
   }
 
-  public static forRoot(myIcons: starkIcon[]): ModuleWithProviders<IconsModule> {
+  public static forRoot(mdiIcons: mdiIcon[]): ModuleWithProviders<IconsModule> {
     return {
       ngModule: IconsModule,
-      providers: [MatIconRegistry, makeEnvironmentProviders([{provide: ICONS_PROVIDER, useValue: myIcons}])]
+      providers: [MatIconRegistry, makeEnvironmentProviders([{provide: ICONS_PROVIDER, useValue: mdiIcons}])]
     }
   }
 
-  public static forChild(myIcons: starkIcon[]): ModuleWithProviders<IconsModule> {
+  public static forChild(mdiIcons: mdiIcon[]): ModuleWithProviders<IconsModule> {
     return {
       ngModule: IconsModule,
-      providers: [MatIconRegistry, makeEnvironmentProviders([{provide: ICONS_PROVIDER, useValue: myIcons}])]
+      providers: [MatIconRegistry, makeEnvironmentProviders([{provide: ICONS_PROVIDER, useValue: mdiIcons}])]
     }
   }
 
