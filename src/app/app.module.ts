@@ -4,11 +4,7 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { MatIconModule } from "@angular/material/icon";
 import {IconsModule} from "./modules/icons/icons.module";
-import {
-  mdiIconAbTesting,
-  mdiIconAbjadArabic,
-  mdiIconPacMan,
-} from "svg-icon-starter/dist"
+import { createMdiIcon } from './modules/icons/mdi-icons';
 
 
 @NgModule({
@@ -20,7 +16,9 @@ import {
     AppRoutingModule,
     MatIconModule,
     IconsModule.forRoot([
-      mdiIconAbTesting, mdiIconAbjadArabic, mdiIconPacMan
+      createMdiIcon('mdiAbTesting'),
+      createMdiIcon('mdiAbjadArabic'),
+      createMdiIcon('mdiPacMan')
     ])
   ],
   providers: [],
